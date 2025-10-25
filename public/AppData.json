@@ -1,0 +1,364 @@
+[
+  {
+    "image": "https://covers.openlibrary.org/b/id/8225261-L.jpg",
+    "title": "To Kill a Mockingbird",
+    "companyName": "Harper Lee",
+    "id": 1,
+    "description": "Set in the racially charged atmosphere of the American South during the 1930s, To Kill a Mockingbird follows young Scout Finch as she navigates childhood innocence, moral awakening, and the harsh realities of prejudice. Through her father, Atticus Finch, a principled lawyer defending a Black man falsely accused of a crime, Scout learns about empathy, courage, and justice. Harper Lee’s masterpiece delves deep into social inequality, compassion, and the importance of standing up for what is right, even when society stands against you. It remains one of the most powerful novels on humanity and moral conscience ever written.",
+    "size": 25.4,
+    "reviews": 4521,
+    "ratingAvg": 4.2,
+    "downloads": 120000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 210 },
+      { "name": "3 star", "count": 550 },
+      { "name": "4 star", "count": 1420 },
+      { "name": "5 star", "count": 2221 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/10521270-L.jpg",
+    "title": "1984",
+    "companyName": "George Orwell",
+    "id": 2,
+    "description": "George Orwell’s dystopian classic 1984 depicts a world under constant surveillance and authoritarian control. Winston Smith, a low-ranking worker in the oppressive regime of Big Brother, dares to question the system. In a society where thought is a crime and history is rewritten daily, Winston’s rebellion and forbidden love expose the dangers of totalitarianism. The novel explores themes of truth, identity, freedom, and manipulation, offering a haunting vision of a future stripped of privacy and individuality. 1984 remains a powerful warning about the fragility of democracy and the devastating consequences of unchecked political power and propaganda.",
+    "size": 18.7,
+    "reviews": 3890,
+    "ratingAvg": 4.5,
+    "downloads": 95000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 1420 },
+      { "name": "5 star", "count": 1820 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/295577-L.jpg",
+    "title": "The Great Gatsby",
+    "companyName": "F. Scott Fitzgerald",
+    "id": 3,
+    "description": "The Great Gatsby captures the glittering excess and hollow dreams of 1920s America through the eyes of Nick Carraway. Set in Long Island, the novel follows Jay Gatsby, a mysterious millionaire obsessed with rekindling his lost love, Daisy Buchanan. Fitzgerald’s elegant prose paints a vivid picture of wealth, passion, and disillusionment amid the Jazz Age. Beneath the glamour lies a sharp critique of the American Dream—its promise of happiness corrupted by greed and superficiality. Through its tragic ending, the novel stands as a timeless reflection on longing, morality, and the illusion of success in modern society.",
+    "size": 40.2,
+    "reviews": 5200,
+    "ratingAvg": 4.6,
+    "downloads": 150000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 460 },
+      { "name": "4 star", "count": 2150 },
+      { "name": "5 star", "count": 2360 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/8231856-L.jpg",
+    "title": "Pride and Prejudice",
+    "companyName": "Jane Austen",
+    "id": 4,
+    "description": "Pride and Prejudice is Jane Austen’s timeless story of love, manners, and social class in Regency England. Elizabeth Bennet, an intelligent and spirited young woman, finds herself both frustrated and fascinated by the proud Mr. Darcy. Through witty dialogue and sharp social observation, Austen exposes the limitations placed on women and the folly of judging others too quickly. The novel explores the balance between reason and emotion, pride and humility, and how true understanding leads to love. Its enduring charm, humor, and insight into human behavior make it one of literature’s most beloved and influential romances.",
+    "size": 27.5,
+    "reviews": 3050,
+    "ratingAvg": 4.3,
+    "downloads": 88000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 520 },
+      { "name": "4 star", "count": 1280 },
+      { "name": "5 star", "count": 970 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/9251561-L.jpg",
+    "title": "The Catcher in the Rye",
+    "companyName": "J.D. Salinger",
+    "id": 5,
+    "description": "J.D. Salinger’s The Catcher in the Rye follows Holden Caulfield, a disillusioned teenager wandering through New York City after being expelled from prep school. Narrated in Holden’s cynical, honest voice, the novel explores themes of innocence, alienation, and the struggle to find authenticity in a superficial world. Holden’s yearning to protect the purity of youth and his rejection of ‘phoniness’ make him one of literature’s most iconic antiheroes. Through its raw emotion and stream-of-consciousness style, the book remains a powerful portrayal of adolescence, loneliness, and the painful process of growing up in an indifferent society.",
+    "size": 15.9,
+    "reviews": 4170,
+    "ratingAvg": 4.4,
+    "downloads": 110000,
+    "ratings": [
+      { "name": "1 star", "count": 75 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 410 },
+      { "name": "4 star", "count": 1880 },
+      { "name": "5 star", "count": 1645 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/240726-L.jpg",
+    "title": "The Hobbit",
+    "companyName": "J.R.R. Tolkien",
+    "id": 6,
+    "description": "In The Hobbit, J.R.R. Tolkien transports readers to Middle-earth to follow Bilbo Baggins, a timid hobbit unexpectedly swept into an epic quest. Accompanied by dwarves and the wizard Gandalf, Bilbo faces trolls, goblins, and the dragon Smaug. Along the way, he discovers courage, cleverness, and a sense of adventure he never knew he possessed. Tolkien’s richly imagined world, full of language, lore, and heroism, laid the foundation for modern fantasy. The Hobbit is both an exciting journey and a timeless moral tale about bravery, friendship, and finding strength in unexpected places within oneself.",
+    "size": 22.3,
+    "reviews": 3650,
+    "ratingAvg": 4.1,
+    "downloads": 76000,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 210 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1460 },
+      { "name": "5 star", "count": 1370 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/7884866-L.jpg",
+    "title": "The Alchemist",
+    "companyName": "Paulo Coelho",
+    "id": 7,
+    "description": "The Alchemist tells the inspiring story of Santiago, a young shepherd who dreams of discovering a hidden treasure near the Egyptian pyramids. Guided by omens and his belief in destiny, he embarks on a journey that transforms his understanding of life, love, and purpose. Along the way, he meets mysterious mentors who teach him about the power of following one’s heart and listening to the Soul of the World. Paulo Coelho’s novel is a poetic allegory about self-discovery, faith, and the pursuit of dreams, reminding readers that true treasure often lies within our own souls.",
+    "size": 33.8,
+    "reviews": 4890,
+    "ratingAvg": 4.5,
+    "downloads": 135000,
+    "ratings": [
+      { "name": "1 star", "count": 85 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 450 },
+      { "name": "4 star", "count": 1900 },
+      { "name": "5 star", "count": 2415 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/10958343-L.jpg",
+    "title": "Harry Potter and the Sorcerer’s Stone",
+    "companyName": "J.K. Rowling",
+    "id": 8,
+    "description": "Harry Potter and the Sorcerer’s Stone introduces readers to the magical world of Hogwarts, where a young orphan discovers he is a wizard destined for greatness. As Harry learns spells, makes friends, and uncovers the mystery of his parents’ death, he must face the dark wizard who once tried to kill him. J.K. Rowling weaves a tale of friendship, courage, and good versus evil, blending humor and wonder with deeper messages about love and self-identity. This first book in the Harry Potter series became a global phenomenon, sparking imagination and rekindling the magic of reading for generations.",
+    "size": 29.1,
+    "reviews": 5230,
+    "ratingAvg": 4.6,
+    "downloads": 140000,
+    "ratings": [
+      { "name": "1 star", "count": 95 },
+      { "name": "2 star", "count": 135 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 2150 },
+      { "name": "5 star", "count": 2430 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/11001054-L.jpg",
+    "title": "The Da Vinci Code",
+    "companyName": "Dan Brown",
+    "id": 9,
+    "description": "Dan Brown’s The Da Vinci Code follows symbologist Robert Langdon and cryptologist Sophie Neveu as they unravel a complex mystery hidden within Leonardo da Vinci’s art. From the Louvre to ancient churches, they race against time to uncover secrets guarded by secret societies and the Catholic Church. Blending history, religion, art, and suspense, Brown crafts a fast-paced thriller that questions faith and truth. The novel challenges conventional ideas about religion while keeping readers on the edge of their seats with its intricate puzzles and plot twists. A global phenomenon, it redefined modern mystery storytelling.",
+    "size": 38.6,
+    "reviews": 3640,
+    "ratingAvg": 4.2,
+    "downloads": 92000,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 210 },
+      { "name": "3 star", "count": 480 },
+      { "name": "4 star", "count": 1250 },
+      { "name": "5 star", "count": 1560 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/8319256-L.jpg",
+    "title": "The Book Thief",
+    "companyName": "Markus Zusak",
+    "id": 10,
+    "description": "Set in Nazi Germany, The Book Thief tells the story of Liesel Meminger, a young girl who steals books and shares them with her neighbors during air raids. Narrated by Death, the novel offers a unique, haunting perspective on war and humanity. Through her foster father’s love and the power of words, Liesel finds solace and meaning amid chaos. Markus Zusak weaves an unforgettable story about resilience, loss, and compassion. The Book Thief is a poetic exploration of how literature can preserve humanity even in the darkest times, touching readers with its beauty and heartbreak.",
+    "size": 21.7,
+    "reviews": 2880,
+    "ratingAvg": 4.4,
+    "downloads": 67000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 1280 },
+      { "name": "5 star", "count": 1130 }
+    ]
+  },
+
+
+  {
+    "image": "https://covers.openlibrary.org/b/id/8228691-L.jpg",
+    "title": "The Lord of the Rings",
+    "companyName": "J.R.R. Tolkien",
+    "id": 11,
+    "description": "The Lord of the Rings is a sweeping epic of friendship, courage, and destiny. When Frodo Baggins inherits the One Ring, a powerful artifact capable of enslaving the world, he must embark on a perilous journey to destroy it in the fires of Mount Doom. Alongside Gandalf, Aragorn, Legolas, and Sam, Frodo faces unimaginable darkness and temptation. Tolkien’s richly imagined Middle-earth blends myth, adventure, and moral depth in a timeless tale about hope and sacrifice. This trilogy remains one of literature’s greatest achievements, inspiring generations through its exploration of good versus evil and the enduring strength of fellowship.",
+    "size": 26.9,
+    "reviews": 4100,
+    "ratingAvg": 4.3,
+    "downloads": 98000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 490 },
+      { "name": "4 star", "count": 1700 },
+      { "name": "5 star", "count": 1590 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/8107893-L.jpg",
+    "title": "The Hunger Games",
+    "companyName": "Suzanne Collins",
+    "id": 12,
+    "description": "In a dystopian future, the nation of Panem forces children to fight to the death in the annual Hunger Games. Katniss Everdeen volunteers to replace her sister and enters the brutal arena, where survival means both physical and emotional endurance. Suzanne Collins combines thrilling action with social commentary on power, inequality, and media manipulation. As Katniss becomes a reluctant symbol of rebellion, she must navigate trust, love, and the cost of defiance. The Hunger Games is a gripping, thought-provoking novel that explores humanity’s darkest instincts and the resilience of hope in the face of oppression.",
+    "size": 45.5,
+    "reviews": 5500,
+    "ratingAvg": 4.5,
+    "downloads": 160000,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 170 },
+      { "name": "3 star", "count": 430 },
+      { "name": "4 star", "count": 2050 },
+      { "name": "5 star", "count": 2740 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/8406783-L.jpg",
+    "title": "The Fault in Our Stars",
+    "companyName": "John Green",
+    "id": 13,
+    "description": "The Fault in Our Stars follows Hazel Grace Lancaster, a witty teenager living with cancer, and Augustus Waters, a charming survivor she meets at a support group. Together, they share laughter, love, and a passion for literature as they face the fragility of life. John Green’s emotionally rich novel explores the beauty and pain of human connection, the search for meaning, and the inevitability of loss. Both heartbreaking and uplifting, it captures how love transcends time and circumstance, reminding readers that even in the face of mortality, every moment can hold infinite significance and grace.",
+    "size": 24.3,
+    "reviews": 2900,
+    "ratingAvg": 4.2,
+    "downloads": 78000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 1090 },
+      { "name": "5 star", "count": 1190 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/10522175-L.jpg",
+    "title": "The Kite Runner",
+    "companyName": "Khaled Hosseini",
+    "id": 14,
+    "description": "Set against the backdrop of a changing Afghanistan, The Kite Runner tells the story of Amir, a privileged boy haunted by his betrayal of his loyal friend Hassan. Years later, as war and exile reshape their homeland, Amir seeks redemption for his past mistakes. Khaled Hosseini’s novel explores themes of guilt, forgiveness, loyalty, and the unbreakable bond between fathers and sons. Through lyrical prose and emotional depth, it captures the complexities of friendship and the lasting scars of trauma. The Kite Runner is a heartbreaking yet hopeful tale about the power of atonement and the resilience of the human spirit.",
+    "size": 30.1,
+    "reviews": 3450,
+    "ratingAvg": 4.4,
+    "downloads": 99000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 1350 },
+      { "name": "5 star", "count": 1570 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/10312515-L.jpg",
+    "title": "The Girl on the Train",
+    "companyName": "Paula Hawkins",
+    "id": 15,
+    "description": "Rachel Watson takes the same train every day, passing by the same houses — until one morning she witnesses something shocking. What she sees sets off a chain of events that pulls her into a tangled web of lies, obsession, and murder. Paula Hawkins’ The Girl on the Train is a psychological thriller about memory, truth, and the dark corners of human behavior. As Rachel’s perception blurs between reality and illusion, readers are drawn into a gripping narrative that examines love, betrayal, and the destructive power of secrets. It’s suspenseful, haunting, and deeply emotional.",
+    "size": 19.8,
+    "reviews": 2600,
+    "ratingAvg": 4.1,
+    "downloads": 64000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 1000 },
+      { "name": "5 star", "count": 1060 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/240727-L.jpg",
+    "title": "Moby-Dick",
+    "companyName": "Herman Melville",
+    "id": 16,
+    "description": "Moby-Dick chronicles Captain Ahab’s obsessive pursuit of the great white whale that maimed him. Through the eyes of Ishmael, Melville crafts a vast maritime adventure filled with philosophical musings, biblical symbolism, and reflections on human ambition. The novel explores the destructive power of obsession, the limits of knowledge, and the confrontation between man and nature. With its poetic language and rich allegory, Moby-Dick remains a towering masterpiece of American literature — a story not just about a hunt for a whale, but about the eternal struggle between revenge, fate, and the meaning of existence itself.",
+    "size": 28.4,
+    "reviews": 4720,
+    "ratingAvg": 4.3,
+    "downloads": 125000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1760 },
+      { "name": "5 star", "count": 2210 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/11153644-L.jpg",
+    "title": "The Chronicles of Narnia",
+    "companyName": "C.S. Lewis",
+    "id": 17,
+    "description": "The Chronicles of Narnia transports readers to a magical realm where children stumble through a wardrobe into a land ruled by talking animals, noble kings, and the majestic lion Aslan. Across seven enchanting stories, C.S. Lewis explores themes of faith, courage, and redemption. From battles between good and evil to lessons about sacrifice and forgiveness, the series blends adventure with Christian allegory and timeless wisdom. It continues to captivate readers of all ages, inviting them into a world where imagination reigns supreme and where hope and bravery triumph even in the darkest of times.",
+    "size": 23.7,
+    "reviews": 1980,
+    "ratingAvg": 4.0,
+    "downloads": 50000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 760 },
+      { "name": "5 star", "count": 800 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/8225631-L.jpg",
+    "title": "Jane Eyre",
+    "companyName": "Charlotte Brontë",
+    "id": 18,
+    "description": "Jane Eyre tells the story of an orphaned girl who rises above hardship to find independence, love, and self-respect. Working as a governess at Thornfield Hall, Jane falls in love with the brooding Mr. Rochester, only to uncover dark secrets that test her strength and morality. Charlotte Brontë’s classic novel blends romance, gothic mystery, and feminist ideals, portraying a woman determined to stay true to her principles in a world that often silences her. Jane Eyre remains a powerful exploration of integrity, passion, and the enduring pursuit of equality and emotional fulfillment.",
+    "size": 20.5,
+    "reviews": 2320,
+    "ratingAvg": 4.2,
+    "downloads": 70000,
+    "ratings": [
+      { "name": "1 star", "count": 55 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 855 },
+      { "name": "5 star", "count": 910 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/8231852-L.jpg",
+    "title": "Brave New World",
+    "companyName": "Aldous Huxley",
+    "id": 19,
+    "description": "Aldous Huxley’s Brave New World envisions a future society built on technological control, genetic engineering, and manufactured happiness. In this so-called utopia, individuality and emotion are sacrificed for stability and consumerism. When outsider John the Savage enters this world, he exposes its moral emptiness and challenges its values. The novel explores freedom, conformity, and the cost of progress, warning against the dehumanizing effects of unchecked science and social manipulation. Written with biting irony and philosophical depth, Brave New World remains a visionary critique of modern civilization and the price of comfort without conscience.",
+    "size": 26.0,
+    "reviews": 3150,
+    "ratingAvg": 4.4,
+    "downloads": 90000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 340 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 1320 }
+    ]
+  },
+  {
+    "image": "https://covers.openlibrary.org/b/id/10491641-L.jpg",
+    "title": "The Silent Patient",
+    "companyName": "Alex Michaelides",
+    "id": 20,
+    "description": "Alicia Berenson, a celebrated painter, seemingly has it all—until one night, she shoots her husband five times and never speaks another word. Psychotherapist Theo Faber becomes obsessed with uncovering her motive. As he delves deeper into Alicia’s past, shocking truths emerge that challenge everything he believes about love, guilt, and madness. Alex Michaelides’ The Silent Patient is a masterful psychological thriller that keeps readers guessing until its breathtaking conclusion. Through elegant prose and chilling suspense, it examines trauma, obsession, and the fragile boundary between sanity and insanity in a story that lingers long after the final page.",
+    "size": 17.2,
+    "reviews": 2750,
+    "ratingAvg": 4.3,
+    "downloads": 82000,
+    "ratings": [
+      { "name": "1 star", "count": 45 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 1000 },
+      { "name": "5 star", "count": 1305 }
+    ]
+  }
+]
